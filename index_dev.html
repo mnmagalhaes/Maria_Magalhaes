@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Desenvolvimento web, automação e tecnologia por Maria Magalhães.">
+    <meta name="theme-color" content="#ffcc00">
+    <title>Desenvolvimento web | Maria Magalhães</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <script src="contact.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Maria Magalhães, página inicial">
+                <span class="brand-mark" aria-hidden="true">MM</span>
+                <span><span class="brand-name">Maria Magalhães</span><span class="brand-note">Dataris · dados com propósito</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="index_sobre.html">Sobre mim</a>
+                <a href="index_sobre.html#portfolio">Projetos</a>
+                <a href="index_dba.html">Dados &amp; SQL</a>
+                <a href="index_dev.html" aria-current="page">Desenvolvimento web</a>
+                <a class="nav-contact" href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">Desenvolvimento web &amp; automação</p>
+                <h1>Experiências digitais claras, úteis e responsivas.</h1>
+                <p class="lead">Crio projetos web e exploro automações para melhorar a forma como pessoas acessam informações e realizam tarefas.</p>
+                <div class="actions">
+                    <a class="button button-primary" href="index_sobre.html#portfolio">Ver projetos em destaque</a>
+                    <a class="button" href="#contato">Conversar</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-muted">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">O que desenvolvo</p>
+                    <h2>Tecnologia pensada para quem vai usar.</h2>
+                    <p>Projetos que combinam organização, interface e atenção aos processos e objetivos envolvidos.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <p class="card-kicker">Web</p>
+                        <h3>Sites e páginas profissionais</h3>
+                        <p>Páginas responsivas para apresentar serviços, projetos e informações com navegação simples.</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-kicker">Aplicações</p>
+                        <h3>Interfaces para sistemas web</h3>
+                        <p>Interfaces organizadas para facilitar o acesso às funcionalidades e aos dados de uma aplicação.</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-kicker">Automação</p>
+                        <h3>Fluxos No/Low-Code</h3>
+                        <p>Automação de tarefas e etapas operacionais, buscando reduzir trabalho repetitivo e melhorar a visibilidade.</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-kicker">Integração</p>
+                        <h3>Dados e experiência digital</h3>
+                        <p>Projetos que aproximam informação, ferramentas e pessoas em uma experiência mais coesa.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contato">
+            <div class="container callout contact-callout">
+                <div class="contact-copy">
+                    <p class="eyebrow">Vamos conversar</p>
+                    <h2>Tem uma ideia para tirar do papel?</h2>
+                    <p>Conte um pouco sobre seu projeto e vamos conversar sobre possibilidades.</p>
+                </div>
+                <form class="contact-form" action="https://wa.me/5511987418226" method="get" target="_blank" rel="noopener" data-contact-form>
+                    <input type="hidden" name="text">
+                    <label for="contact-name">Seu nome
+                        <input id="contact-name" autocomplete="name" required>
+                    </label>
+                    <label for="contact-email">Seu e-mail
+                        <input id="contact-email" type="email" autocomplete="email" required>
+                    </label>
+                    <label for="contact-service">Como posso ajudar?
+                        <textarea id="contact-service" required></textarea>
+                    </label>
+                    <button class="button button-primary" type="submit">Enviar pelo WhatsApp</button>
+                    <p class="contact-note">O WhatsApp abrirá com a mensagem pronta para você confirmar o envio.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Maria Magalhães · Dataris</p>
+            <a class="footer-link" href="index.html">Voltar ao início</a>
+        </div>
+    </footer>
+</body>
+</html>
